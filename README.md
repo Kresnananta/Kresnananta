@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kresnananta.vercel.app/" target="_blank">
+  <a href="https://kresnaananta.dev" target="_blank">
     <img src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=web&logoColor=white">
   </a>
   
